@@ -1,0 +1,12 @@
+; specific settings for xpm2ps to fix overlap
+titlefont        = Helvetica
+titlefontsize    = 20
+; AXIS LABELS
+x-major          = 20       ; Ticks every 20 (20, 40, 60, 80...)
+x-minor          = 1
+x-label-fontsize = 12       ; Smaller font prevents overlap
+x-title          = Time (ns)
+y-major          = 20       ; Ticks every 60 (60, 120, 180...)
+y-minor          = 5
+y-label-fontsize = 12
+y-title          = Residue
